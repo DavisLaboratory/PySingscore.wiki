@@ -75,7 +75,7 @@ plotting distribution of ranks single sample, D_Ctrl_R1 -  first find ranks
 
     plotrankdist(ranks=ranked_data, colour_1='r', colour_2='b', show=True)
 ```
-[[/images/barcode.png]]
+[[/images/barcode.png | width = 75]]
 
 for significance test
 ```python
