@@ -82,7 +82,7 @@ More than a single sample may be plotted, but nrows and ncols should be set to a
 ```
 [[/images/barcode.png | width = 75]]
 
-for significance test, the blue indicates the score for each sample whilst the red line indicates a significance threshold set at = 0.05, such that a score greater than this threshold may indicate that a sample significantly reflects a gene signature. 
+for significance test, the blue vertical line indicates the score for each sample whilst the red line indicates a significance threshold set at = 0.05, such that a score greater than this threshold may indicate that a sample significantly reflects a gene signature. The significance threshold can be excluded if desired by setting threshold = 0
 ```python
 
     permd = permutate(data, n_up=193, n_down=108)
