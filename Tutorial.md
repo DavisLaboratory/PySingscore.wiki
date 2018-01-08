@@ -1,6 +1,6 @@
-#Welcome to singscore wiki
+# Welcome to singscore wiki
 
-##Install
+## Install
 
 Ensure that you have git installed, in Terminal
 
