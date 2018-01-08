@@ -86,4 +86,4 @@ for significance test
     nulldistribution(permutations=permd, score=scored_data, nrows=2, ncols=5,
                   threshold=0.05, show=True)
 ```
-[[/images/nulldist.png]]
+[[/images/nulldist.png | width = 110]]
