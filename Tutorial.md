@@ -55,9 +55,12 @@ identifier on a new line and with no headings or other characters.
     down = list(down['EntrezID'])
 ```
 
-scoring
+For scoring both single direction (up-regulated) signatures as well as bi-directional signatures may be used. Only up_gene is a required argument
 ```python
-    scored_data = score(up_gene=up, down_gene=down,sample=data,
+    scored_data_single = score(up_gene=up, sample=data,
+                    norm_method='theoretical', full_data=True)
+    
+    scored_data_both = score(up_gene=up, down_gene=down,sample=data,
                     norm_method='theoretical', full_data=True)
 ```
 
