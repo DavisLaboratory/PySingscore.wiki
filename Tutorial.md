@@ -64,9 +64,9 @@ For scoring both single direction (up-regulated) signatures as well as bi-direct
                     norm_method='theoretical', full_data=True)
 ```
 
-plot dispersion of scores
+The dispersion of scores, generates a plot where each point represents a sample, with a score (x-axis) and the dispersion of the ranks which made up that score (y-axis). In order to plot dispersion of scores, if visualisation of different conditions is desired, then the a test string, control string and test label should be included. Otherwise points will be plotted in a uniform manner.
 ```python
-    plotdispersion(scored_data, ctrlstring='Ctrl', teststring='TGFb',
+    plotdispersion(scored_data_both, ctrlstring='Ctrl', teststring='TGFb',
                 testlabel='TGFb',colour_1='g', colour_2='b',show=True)
 ```
 [[/images/dispersion.png | width = 100]]
