@@ -1,8 +1,4 @@
-Welcome to the singscore wiki!
-
-
-
-This is another change!
+#Welcome to singscore wiki
 
 ##Install
 
