@@ -77,7 +77,7 @@ plotting distribution of ranks single sample, D_Ctrl_R1 -  first find ranks
 ```
 [[/images/barcode.png | width = 75]]
 
-for significance test
+for significance test, the blue indicates the score for each sample whilst the red line indicates a significance threshold set at = 0.05
 ```python
 
     permd = permutate(data, n_up=193, n_down=108)
