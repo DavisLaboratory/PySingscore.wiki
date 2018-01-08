@@ -66,7 +66,7 @@ plot dispersion of scores
     plotdispersion(scored_data, ctrlstring='Ctrl', teststring='TGFb',
                 testlabel='TGFb',colour_1='g', colour_2='b',show=True)
 ```
-[[/images/dispersion.png]]
+[[/images/dispersion.png | width = 100]]
 
 plotting distribution of ranks single sample, D_Ctrl_R1 -  first find ranks
 ```python
