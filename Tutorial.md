@@ -71,11 +71,13 @@ The dispersion of scores, generates a plot where each point represents a sample,
 ```
 [[/images/dispersion.png | width = 100]]
 
-plotting distribution of ranks single sample, D_Ctrl_R1 -  first find ranks
+A barcode plot is used to visualise the distribution of ranks within a given sample. Both up and down gene sets may be used, but like score(), only an up gene set is required. 
 ```python
     ranked_data = rank(up_gene=up, down_gene=down, sample=data[['D_Ctrl_R1']],
                       norm_method='theoretical')
-
+```
+More than a single sample may be plotted, but nrows and ncols should be set to appropriate dimensions such that the number of samples will be fit ie for 10 samples nrows=2 and ncols=5 is an appropriate grid.
+```python
     plotrankdist(ranks=ranked_data, colour_1='r', colour_2='b', show=True)
 ```
 [[/images/barcode.png | width = 75]]
