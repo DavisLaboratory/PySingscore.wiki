@@ -19,6 +19,10 @@ Install requirements
 activate myenv
 conda install numpy scipy statsmodels pandas matplotlib seaborn
 ```
+Now install singscore
+```
+pip install git+https://github.com/kristyhoran/singscore
+```
 To deactivate myenv
 ```
 deactivate myenv
