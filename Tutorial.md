@@ -1,18 +1,32 @@
 # Welcome to singscore wiki
 
-## Install
+## Install (Unix)
 
-Ensure that you have git installed, in Terminal
-
-```
-    pip install git
-```
+Ensure that you have git installed
 
 Then
 ```
     pip install git+https://github.com/kristyhoran/singscore
 ```
 
+## Install (Windows)
+Create a conda environment
+```
+conda create -n myenv python=3.6
+```
+Install requirements
+```
+activate myenv
+conda install numpy scipy statsmodels pandas matplotlib seaborn
+```
+To deactivate myenv
+```
+deactivate myenv
+```
+or
+```
+source deactivate myenv
+```
 Example workflow
 ----------------
 The example data was originally used in Foroutan et al 2017 (DOI: 10
